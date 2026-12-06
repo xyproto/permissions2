@@ -801,6 +801,6 @@ Note that the `redigo` repository was recently moved to `https://github.com/gomo
 
 ## General information
 
-* Version: 2.7.3
+* Version: 2.7.4
 * License: BSD-3
 * Alexander F. Rødseth &lt;xyproto@archlinux.org&gt;
